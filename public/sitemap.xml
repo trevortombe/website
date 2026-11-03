@@ -3,16 +3,42 @@
     
     <url>
     
+<<<<<<< HEAD
       <loc>https://www.trevortombe.com/</loc>
       <lastmod>2029-03-04T09:00:00+00:00</lastmod>
+=======
+      <loc>https://www.trevortombe.com/publication/ctax_food/</loc>
+      <lastmod>2025-12-01T00:00:00-07:00</lastmod>
+>>>>>>> 530e7a579c259949f0263e6172c33ce62a626b09
     </url>
     
   
     
     <url>
     
+<<<<<<< HEAD
       <loc>https://www.trevortombe.com/publication_types/2/</loc>
       <lastmod>2024-11-25T00:00:00+00:00</lastmod>
+=======
+      <loc>https://www.trevortombe.com/publication/mli_unilateral/</loc>
+      <lastmod>2025-02-27T00:00:00-07:00</lastmod>
+    </url>
+    
+  
+    
+    <url>
+    
+      <loc>https://www.trevortombe.com/publication/irpp_ctax/</loc>
+      <lastmod>2024-12-12T00:00:00-07:00</lastmod>
+    </url>
+    
+  
+    
+    <url>
+    
+      <loc>https://www.trevortombe.com/publication/canada_misallocation/</loc>
+      <lastmod>2024-12-01T00:00:00-07:00</lastmod>
+>>>>>>> 530e7a579c259949f0263e6172c33ce62a626b09
     </url>
     
   
@@ -27,6 +53,7 @@
     
     <url>
     
+<<<<<<< HEAD
       <loc>https://www.trevortombe.com/publication/ctax_food/</loc>
       <lastmod>2024-11-25T00:00:00+00:00</lastmod>
     </url>
@@ -37,6 +64,10 @@
     
       <loc>https://www.trevortombe.com/publication_types/</loc>
       <lastmod>2024-11-25T00:00:00+00:00</lastmod>
+=======
+      <loc>https://www.trevortombe.com/publication/chamber_trade/</loc>
+      <lastmod>2024-10-01T00:00:00-06:00</lastmod>
+>>>>>>> 530e7a579c259949f0263e6172c33ce62a626b09
     </url>
     
   
@@ -59,6 +90,22 @@
     
     <url>
     
+      <loc>https://www.trevortombe.com/publication/interdiscipline/</loc>
+      <lastmod>2024-05-01T00:00:00-06:00</lastmod>
+    </url>
+    
+  
+    
+    <url>
+    
+      <loc>https://www.trevortombe.com/publication/app/</loc>
+      <lastmod>2024-03-01T00:00:00-07:00</lastmod>
+    </url>
+    
+  
+    
+    <url>
+    
       <loc>https://www.trevortombe.com/publication/bonds_banknotes/</loc>
       <lastmod>2023-11-21T00:00:00+00:00</lastmod>
     </url>
@@ -75,6 +122,7 @@
     
     <url>
     
+<<<<<<< HEAD
       <loc>https://www.trevortombe.com/publication/app/</loc>
       <lastmod>2023-09-21T00:00:00+00:00</lastmod>
     </url>
@@ -85,6 +133,10 @@
     
       <loc>https://www.trevortombe.com/publication_types/6/</loc>
       <lastmod>2023-04-01T00:00:00+00:00</lastmod>
+=======
+      <loc>https://www.trevortombe.com/publication/inflation/</loc>
+      <lastmod>2023-06-01T00:00:00-06:00</lastmod>
+>>>>>>> 530e7a579c259949f0263e6172c33ce62a626b09
     </url>
     
   
@@ -123,6 +175,7 @@
     
     <url>
     
+<<<<<<< HEAD
       <loc>https://www.trevortombe.com/publication/inflation/</loc>
       <lastmod>2023-01-23T00:00:00+00:00</lastmod>
     </url>
@@ -131,6 +184,8 @@
     
     <url>
     
+=======
+>>>>>>> 530e7a579c259949f0263e6172c33ce62a626b09
       <loc>https://www.trevortombe.com/publication/fi_internal_trade/</loc>
       <lastmod>2022-11-01T00:00:00+00:00</lastmod>
     </url>
@@ -435,6 +490,7 @@
     
     <url>
     
+<<<<<<< HEAD
       <loc>https://www.trevortombe.com/publication/canada_misallocation/</loc>
       <lastmod>2020-07-30T00:00:00+00:00</lastmod>
     </url>
@@ -443,6 +499,8 @@
     
     <url>
     
+=======
+>>>>>>> 530e7a579c259949f0263e6172c33ce62a626b09
       <loc>https://www.trevortombe.com/talk/yeg_chamber_may2020/</loc>
       <lastmod>2020-05-22T09:00:00+00:00</lastmod>
     </url>
@@ -932,7 +990,56 @@
     <url>
     
       <loc>https://www.trevortombe.com/publication/submeters/</loc>
+<<<<<<< HEAD
       <lastmod>2011-12-01T00:00:00+00:00</lastmod>
+=======
+      <lastmod>2011-12-01T00:00:00-07:00</lastmod>
+    </url>
+    
+  
+    
+    <url>
+    
+      <loc>https://www.trevortombe.com/publication_types/2/</loc>
+      <lastmod>2025-12-01T00:00:00-07:00</lastmod>
+      <priority>0</priority>
+    </url>
+    
+  
+    
+    <url>
+    
+      <loc>https://www.trevortombe.com/publication_types/3/</loc>
+      <lastmod>2024-12-01T00:00:00-07:00</lastmod>
+      <priority>0</priority>
+    </url>
+    
+  
+    
+    <url>
+    
+      <loc>https://www.trevortombe.com/publication_types/4/</loc>
+      <lastmod>2025-02-27T00:00:00-07:00</lastmod>
+      <priority>0</priority>
+    </url>
+    
+  
+    
+    <url>
+    
+      <loc>https://www.trevortombe.com/publication_types/6/</loc>
+      <lastmod>2023-04-01T00:00:00-06:00</lastmod>
+      <priority>0</priority>
+    </url>
+    
+  
+    
+    <url>
+    
+      <loc>https://www.trevortombe.com/tags/alberta-economy/</loc>
+      <lastmod>2021-04-09T00:00:00-06:00</lastmod>
+      <priority>0</priority>
+>>>>>>> 530e7a579c259949f0263e6172c33ce62a626b09
     </url>
     
   
@@ -940,6 +1047,37 @@
     <url>
     
       <loc>https://www.trevortombe.com/categories/</loc>
+<<<<<<< HEAD
+=======
+      <priority>0</priority>
+    </url>
+    
+  
+    
+    <url>
+    
+      <loc>https://www.trevortombe.com/project/</loc>
+      <lastmod>2021-04-09T00:00:00-06:00</lastmod>
+      <priority>0</priority>
+    </url>
+    
+  
+    
+    <url>
+    
+      <loc>https://www.trevortombe.com/tags/public-finance/</loc>
+      <lastmod>2020-08-01T00:00:00-06:00</lastmod>
+      <priority>0</priority>
+    </url>
+    
+  
+    
+    <url>
+    
+      <loc>https://www.trevortombe.com/publication_types/</loc>
+      <lastmod>2025-12-01T00:00:00-07:00</lastmod>
+      <priority>0</priority>
+>>>>>>> 530e7a579c259949f0263e6172c33ce62a626b09
     </url>
     
   

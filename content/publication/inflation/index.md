@@ -1,6 +1,6 @@
 +++
 title = "The Rise (And Fall?) of Inflation in Canada: A Detailed Analysis of Its Post-Pandemic Experience"
-date = 2023-01-23
+date = 2023-06-01
 draft = false
 
 # Authors. Comma separated list, e.g. `["Bob Smith", "David Jones"]`.
@@ -18,8 +18,8 @@ authors = ["Yu Chen","Trevor Tombe"]
 publication_types = ["2"]
 
 # Publication name and optional abbreviated version.
-publication = "*Canadian Public Policy, forthcoming*"
-publication_short = "*Canadian Public Policy, forthcoming*"
+publication = "*Canadian Public Policy 49 (2): 197-217*"
+publication_short = "*Canadian Public Policy 49 (2): 197-217*"
 
 # Abstract and optional shortened version.
 abstract = "Canada's inflation rate rose to generational highs in 2022. We explore this rapid surge. Using new methods and detailed household consumption data, we separately identify demand- and supply-driven price increases. We find the latter accounts for most of inflation's rise-especially among energy-intensive and highly traded items. In addition, we find items with normally transitory price changes or those highly sensitive to interest rates account for nearly all the increase. Our work sheds important new light on recent inflation trends and illustrates new empirical methods that can add value to inflation monitoring efforts in Canada."
