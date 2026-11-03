@@ -12,7 +12,7 @@ time_end = ""
 authors = []
 
 # Abstract and optional shortened version.
-abstract = "How can Canada face COVID-19 challenges, learning from early political and policy lessons? The COVID-19 crisis is truly global in nature, and countries and provinces are responding to outstanding change and uncertainty within public health and throughout the economy. In this special webinar, MISC Director Daniel Béland reflects on the impact of past global crises, drawing on early political and policy lessons to explore how Canada can face the new challenges of today. The webinar will be followed by a question and discussion period."
+abstract = "How can Canada face COVID-19 challenges, learning from early political and policy lessons? The COVID-19 crisis is truly global in nature, and countries and provinces are responding to outstanding change and uncertainty within public health and throughout the economy. In this special webinar, MISC Director Daniel Beland reflects on the impact of past global crises, drawing on early political and policy lessons to explore how Canada can face the new challenges of today. The webinar will be followed by a question and discussion period."
 abstract_short = ""
 
 # Name of event and optional event URL.
