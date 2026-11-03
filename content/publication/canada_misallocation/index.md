@@ -1,6 +1,6 @@
 +++
 title = "The Aggregate Productivity Effect of Labour and Capital Market Distortions in Canada"
-date = 2024-12-01
+date = 2026-02-01
 draft = false
 
 # Authors. Comma separated list, e.g. `["Bob Smith", "David Jones"]`.
@@ -15,11 +15,11 @@ authors = ["Yu Chen","Trevor Tombe"]
 # 4 = Report
 # 5 = Book
 # 6 = Book section
-publication_types = ["3"]
+publication_types = ["2"]
 
 # Publication name and optional abbreviated version.
-publication = "*Canadian Journal of Economics, Forthcoming*"
-publication_short = "*Canadian Journal of Economics, Forthcoming*"
+publication = "*Canadian Journal of Economics 59 (1): 42-66*"
+publication_short = "*Canadian Journal of Economics 59 (1): 42-66*"
 
 # Abstract and optional shortened version.
 abstract = "How efficiently are workers, investment capital, and production distributed across firms in Canada? And how have they varied over time, across regions, and between sectors? To answer these questions, we present novel measures of the degree of resource misallocation over time and space using uniquely detailed firm-level data (T2-LEAP) between 2001 and 2015. We find the dispersion of marginal returns to both capital and labour across firms have increased significantly during this period, suggesting allocative efficiency is deteriorating. Using a rich but tractable multi-sector model of heterogeneous firms,we find that had the misallocation of labour and capital not worsened over our period of analysis, aggregate Canadian productivity would be significantly higher. Worsening allocations between sectors alone accounts for approximately half of the widening productivity gap between Canada and the United States over this period."
@@ -61,7 +61,7 @@ url_source = ""
 
 # Custom links (optional).
 #   Uncomment line below to enable. For multiple links, use the form `[{...}, {...}, {...}]`.
-# url_custom = [{name = "Custom Link", url = "http://example.org"}]
+url_custom = [{name = "Journal Article", url = "https://doi.org/10.1111/caje.70047"}]
 
 # Digital Object Identifier (DOI)
 doi = ""
