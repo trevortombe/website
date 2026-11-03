@@ -2,42 +2,42 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Posts on Trevor Tombe</title>
-    <link>https://www.trevortombe.com/post/</link>
+    <link>/post/</link>
     <description>Recent content in Posts on Trevor Tombe</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
     <copyright>&amp;copy; 2019</copyright>
-    <lastBuildDate>Sun, 01 Jan 2017 00:00:00 -0700</lastBuildDate>
+    <lastBuildDate>Sun, 01 Jan 2017 00:00:00 -0600</lastBuildDate>
     
-	<atom:link href="https://www.trevortombe.com/post/index.xml" rel="self" type="application/rss+xml" />
+	<atom:link href="/post/index.xml" rel="self" type="application/rss+xml" />
     
     
     <item>
       <title>Conflict of Interest Disclosure</title>
-      <link>https://www.trevortombe.com/post/conflict/conflict/</link>
-      <pubDate>Mon, 25 Nov 2024 00:00:00 +0000</pubDate>
+      <link>/post/conflict/conflict/</link>
+      <pubDate>Sat, 01 Mar 2025 00:00:00 +0000</pubDate>
       
-      <guid>https://www.trevortombe.com/post/conflict/conflict/</guid>
+      <guid>/post/conflict/conflict/</guid>
       <description>The American Economic Association urges its members and other economists to disclose potential conflicts of interest through financial support (whether in monetary or non-monetary forms), paid or unpaid positions as officers, directors, or board members of non-profit or for-profit organizations, and if other interested third parties have financial, ideological, or political stakes in their work.
 This is a best efforts disclosure based on the most recent five years of activity.</description>
     </item>
     
     <item>
       <title>SEPH Test</title>
-      <link>https://www.trevortombe.com/post/seph/</link>
+      <link>/post/seph/</link>
       <pubDate>Thu, 24 Jan 2019 00:00:00 +0000</pubDate>
       
-      <guid>https://www.trevortombe.com/post/seph/</guid>
+      <guid>/post/seph/</guid>
       <description>This is a work in progress.
 A selection of some of my graphical analysis, based on the latest data, is available here.</description>
     </item>
     
     <item>
       <title>newmd</title>
-      <link>https://www.trevortombe.com/post/testing/</link>
+      <link>/post/testing/</link>
       <pubDate>Tue, 08 Jan 2019 00:00:00 +0000</pubDate>
       
-      <guid>https://www.trevortombe.com/post/testing/</guid>
+      <guid>/post/testing/</guid>
       <description>Here is some text. Lots of text. So much text.
 Gee this is fun!
 Let’s add a table, just for kicks.
@@ -48,10 +48,10 @@ This summation expression is in display form.
     
     <item>
       <title>Labour Force Survey</title>
-      <link>https://www.trevortombe.com/post/lfs/</link>
+      <link>/post/lfs/</link>
       <pubDate>Sun, 06 Jan 2019 00:00:00 +0000</pubDate>
       
-      <guid>https://www.trevortombe.com/post/lfs/</guid>
+      <guid>/post/lfs/</guid>
       <description>This is a work in progress.
 Each month Statistics Canada releases their Labour Force Survey. This is the main source of information on the latest labour market trends throughout Canada.
 A selection of some of my graphical analysis, based on the latest data, is available here.
@@ -60,10 +60,10 @@ Selected statistics for Calgary and Edmonton are here</description>
     
     <item>
       <title>Labour Force Survey, CMA Detail</title>
-      <link>https://www.trevortombe.com/post/lfs_cma/</link>
+      <link>/post/lfs_cma/</link>
       <pubDate>Sun, 06 Jan 2019 00:00:00 +0000</pubDate>
       
-      <guid>https://www.trevortombe.com/post/lfs_cma/</guid>
+      <guid>/post/lfs_cma/</guid>
       <description>This is a work in progress.
 Each month Statistics Canada releases their Labour Force Survey. This is the main source of information on the latest labour market trends throughout Canada.
 A selection of some of my graphical analysis, based on the latest data, is available here.

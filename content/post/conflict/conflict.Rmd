@@ -24,16 +24,7 @@ According to the AEA disclosure policy, authors "should identify each interested
 
 **Ad-Hoc (Past Six Years)**
 
-<<<<<<< HEAD
 - Public Policy Forum (2025): research paper
-- Government of Canada (2022-24): advisory services on internal trade policies
-- Canadian Chamber of Commerce (2024-25): research paper; data products
-- Myers LLP (2022-24): expert advice
-- Government of NWT (2024): expert advice
-- Government of Nova Scotia (2024-25): expert advice
-- Macdonald-Laurier Institute (2022; 2024-25): research papers
-- Government of Canada (2020): research and analysis of interprovincial trade costs and policies
-=======
 - McGraw Hill Education (2022-25): textbook revisions and data updates
 - Government of Nova Scotia (2025): consulting services
 - Canadian Chamber of Commerce (2024-25): research paper and data projects
@@ -42,7 +33,6 @@ According to the AEA disclosure policy, authors "should identify each interested
 - Myers LLP (2022-24): expert advice
 - Government of NWT (2024): judicial compensation commission
 - Government of Canada (2020): research and analysis of interprovincial trade
->>>>>>> 530e7a579c259949f0263e6172c33ce62a626b09
 - Government of British Columbia (2020): research contributions to the BC Basic Income Panel (report public)
 - Yukon Government (2017): member of the financial advisory panel (report public)
 - Mount Royal University (2023): undergraduate program review

@@ -1,1 +1,1 @@
-options(blogdown.hugo.version = "0.18")
+options(blogdown.hugo.version = "0.53")

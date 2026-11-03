@@ -2,32 +2,32 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Alberta Economy on Trevor Tombe</title>
-    <link>https://www.trevortombe.com/tags/alberta-economy/</link>
+    <link>/tags/alberta-economy/</link>
     <description>Recent content in Alberta Economy on Trevor Tombe</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
     <copyright>&amp;copy; 2019</copyright>
     <lastBuildDate>Fri, 09 Apr 2021 00:00:00 -0600</lastBuildDate>
     
-	<atom:link href="https://www.trevortombe.com/tags/alberta-economy/index.xml" rel="self" type="application/rss+xml" />
+	<atom:link href="/tags/alberta-economy/index.xml" rel="self" type="application/rss+xml" />
     
     
     <item>
       <title>Alberta Economic Conditions Index</title>
-      <link>https://www.trevortombe.com/project/eci/</link>
+      <link>/project/eci/</link>
       <pubDate>Fri, 09 Apr 2021 00:00:00 -0600</pubDate>
       
-      <guid>https://www.trevortombe.com/project/eci/</guid>
+      <guid>/project/eci/</guid>
       <description>This index compiles monthly data from a variety of sourses to estimate real-time economic conditions in Alberta. It closely follows the Chicago Fed National Activity Index. These estimates will be periodically updated, and typically come with a two to three month lag before all the necessary monthly data is available from Statistics Canada.
 You can download a CSV file of the montly index values here.</description>
     </item>
     
     <item>
       <title>Alberta Labour Market Indicators</title>
-      <link>https://www.trevortombe.com/lfs_backup_index/</link>
+      <link>/lfs_backup_index/</link>
       <pubDate>Mon, 01 Feb 2021 00:00:00 -0700</pubDate>
       
-      <guid>https://www.trevortombe.com/lfs_backup_index/</guid>
+      <guid>/lfs_backup_index/</guid>
       <description>This is a work in progress.
 Labour Force Survey Each month Statistics Canada releases their Labour Force Survey. This is the main source of information on the latest labour market trends throughout Canada.
 A selection of some of the latest data is available here. Selected statistics for Calgary and Edmonton are here
@@ -36,10 +36,10 @@ Survey of Payroll, Employment and Hours A summary of the latest SEPH data is ava
     
     <item>
       <title>Alberta&#39;s Fiscal Future</title>
-      <link>https://www.trevortombe.com/project/ab-fiscal-future/</link>
+      <link>/project/ab-fiscal-future/</link>
       <pubDate>Fri, 27 Oct 2017 00:00:00 -0600</pubDate>
       
-      <guid>https://www.trevortombe.com/project/ab-fiscal-future/</guid>
+      <guid>/project/ab-fiscal-future/</guid>
       <description>The Alberta&amp;rsquo;s Fiscal Future (AFF) project is a two-year research/public engagement initiative providing the public and policy makers with in-depth analyses of Alberta&amp;rsquo;s fiscal situation and policy options to address it.
 The main site for the project is at the School of Public Policy.</description>
     </item>

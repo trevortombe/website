@@ -18,13 +18,8 @@ authors = ["Yu Chen","Trevor Tombe"]
 publication_types = ["3"]
 
 # Publication name and optional abbreviated version.
-<<<<<<< HEAD
-publication = "*Canadian Journal of Economics, forthcoming*"
-publication_short = "*Canadian Journal of Economics, forthcoming*"
-=======
 publication = "*Canadian Journal of Economics, Forthcoming*"
 publication_short = "*Canadian Journal of Economics, Forthcoming*"
->>>>>>> 530e7a579c259949f0263e6172c33ce62a626b09
 
 # Abstract and optional shortened version.
 abstract = "How efficiently are workers, investment capital, and production distributed across firms in Canada? And how have they varied over time, across regions, and between sectors? To answer these questions, we present novel measures of the degree of resource misallocation over time and space using uniquely detailed firm-level data (T2-LEAP) between 2001 and 2015. We find the dispersion of marginal returns to both capital and labour across firms have increased significantly during this period, suggesting allocative efficiency is deteriorating. Using a rich but tractable multi-sector model of heterogeneous firms,we find that had the misallocation of labour and capital not worsened over our period of analysis, aggregate Canadian productivity would be significantly higher. Worsening allocations between sectors alone accounts for approximately half of the widening productivity gap between Canada and the United States over this period."

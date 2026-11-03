@@ -3,3 +3,5 @@
 .RData
 .Ruserdata
 blogdown/
+
+.hugo_build.lock
