@@ -22,7 +22,7 @@ publication = "*MEI Economic Note*"
 publication_short = "*MEI Economic Note*"
 
 # Abstract and optional shortened version.
-abstract = ""
+abstract = "This Economic Note was prepared by Trevor Tombe, Senior Fellow at the MEI, in collaboration with Gabriel Giguere, Senior Policy Analyst at the MEI. The MEI's Taxation Series aims to shine a light on the fiscal policies of governments and to study their effect on economic growth and the standard of living of citizens."
 abstract_short = ""
 
 # Is this a selected publication? (true/false)

@@ -22,7 +22,7 @@ publication = "*Report for the Calgary Chamber of Commerce*"
 publication_short = "*Report for the Calgary Chamber of Commerce*"
 
 # Abstract and optional shortened version.
-abstract = ""
+abstract = "A new report by University of Calgary economist Trevor Tombe, commissioned by the Calgary Chamber of Commerce, examines the potential economic implications of Alberta separating from Canada. Expanding on early findings released in June 2026, this report reveals Alberta is more trade exposed than any other province, would experience significant flight of both capital and labour, putting considerable pressure on public finances and therefore taxation levels."
 abstract_short = ""
 
 # Is this a selected publication? (true/false)
