@@ -1,7 +1,7 @@
 ---
 title: "Conflict of Interest Disclosure"
 author: "Trevor Tombe"
-date: 2025-03-01
+date: 2026-12-02
 output: html_document
 ---
 
@@ -19,6 +19,7 @@ According to the AEA disclosure policy, authors "should identify each interested
 
 - University of Calgary (2012-Present): amounts disclosed publicly according to Government of Alberta regulations
 - Canadian Tax Foundation (2020-Present): services related to *Finances of the Nation*
+- Business Council of British Columbia (2026-Present): economic analysis and advisory services
 - Financial support through various grants from the Social Sciences and Humanities Research Council (individually listed on my CV)
   - Funds cover research expenses, primarily graduate student support, and no personal financial benefit results
 
@@ -53,6 +54,7 @@ According to the AEA disclosure policy, authors "should identify each interested
 
 - Professor, University of Calgary
 - Co-Director, Finances of the Nation, *Canadian Tax Journal*
+- Chief Economist, Business Council of British Columbia
 - Associate Editor, *Economic Inquiry*
 - Co-editor, *Canadian Public Policy*
 - Board Member, The University of Calgary Faculty Association
