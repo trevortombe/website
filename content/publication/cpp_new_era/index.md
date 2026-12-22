@@ -1,6 +1,6 @@
 +++
 title = "A New Era for Canada's Economy?"
-date = 2026-10-01
+date = 2026-12-01
 draft = false
 
 # Authors. Comma separated list, e.g. `["Bob Smith", "David Jones"]`.
@@ -15,11 +15,11 @@ authors = ["Trevor Tombe"]
 # 4 = Report
 # 5 = Book
 # 6 = Book section
-publication_types = ["3"]
+publication_types = ["2"]
 
 # Publication name and optional abbreviated version.
-publication = "*Canadian Public Policy, forthcoming*"
-publication_short = "*Canadian Public Policy, forthcoming*"
+publication = "*Canadian Public Policy 52 (4): 351-364*"
+publication_short = "*Canadian Public Policy 52 (4): 351-364*"
 
 # Abstract and optional shortened version.
 abstract = ""
@@ -33,7 +33,7 @@ slides = ""
 tags = []
 
 # Links (optional).
-url_pdf = ""
+url_pdf = "https://utppublishing.com/doi/epdf/10.3138/cpp.2026-012"
 url_preprint = ""
 url_code = ""
 url_dataset = ""
@@ -44,7 +44,7 @@ url_poster = ""
 url_source = ""
 
 # Custom links (optional).
-url_custom = []
+url_custom = [{name = "Journal Website", url = "https://utppublishing.com/doi/10.3138/cpp.2026-012"}]
 
 # Digital Object Identifier (DOI)
 doi = ""
