@@ -5,6 +5,9 @@ title = "Alberta's Fiscal Future"
 # Date this page was created.
 date = 2017-10-27T00:00:00
 
+# Hidden from the site. Set to false to show it again.
+draft = true
+
 # Project summary to display on homepage.
 summary = "The Alberta's Fiscal Future (AFF) project is a two-year research/public engagement initiative providing the public and policy makers with in-depth analyses of Alberta's fiscal situation and policy options to address it."
 

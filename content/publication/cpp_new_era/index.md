@@ -22,7 +22,8 @@ publication = "*Canadian Public Policy 52 (4): 351-364*"
 publication_short = "*Canadian Public Policy 52 (4): 351-364*"
 
 # Abstract and optional shortened version.
-abstract = ""
+# (The invisible \u2060 stops Hugo from turning "(c)" into a copyright sign.)
+abstract = "The second Trump administration has produced one of the largest changes in US trade policy in that country's history. For Canada, this shock also interacts with slower-moving domestic pressures, and together, they may mark the start of a new era for Canada's economy. This article places the trade shock in historical context and shows that the average tariff rate on Canadian exports understates its significance, for three reasons: (a) policy uncertainty, (b) variation in tariffs across products, and (\u2060c) uneven regional exposure. But even so, its cost is smaller than what a decade of slow productivity growth has already amounted to. Matching US growth over the last decade would have left Canada's economy 18.5 percent larger. Slower growth also tightens fiscal constraints on governments, just as military spending rises to 3.5 percent of GDP by 2035 and health costs rise with an aging population. This article finds that federal and provincial debt may both be on unsustainable paths. Productivity growth of 0.7 percent per year above a normal pace of roughly 1 percent, sustained every year, would reverse this trend and improve economic outcomes—but only slowly. If the United States grows at that normal 1 percent pace, such a boost would only return Canada to its 2014 relative position by 2050. Efforts to boost productivity may therefore be the central policy challenge of our time and may dominate the policy agenda in Canada for decades to come."
 abstract_short = ""
 
 # Is this a selected publication? (true/false)
